@@ -1,0 +1,16 @@
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+.DS_Store
+data/
+
+.vercel
+
+node_modules/
+.next/
+.env*
+*.rar
+*.zip
+.DS_Store
